@@ -1,0 +1,17 @@
+# Jupyter workspace settings
+.jupyter/
+
+# Jupyter automatic checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary files
+.DS_Store
+*.tm
